@@ -1,0 +1,20 @@
+{
+  "name": "prettytable",
+  "package": "prettytable",
+  "version": "1.0.0",
+  "title": "مكتبة prettytable — جداول نصية جميلة للغة APL",
+  "description": "جداول نصية جميلة. كلمات عربية للغة APL تلف حزمة prettytable.",
+  "entry": "prettytable_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prettytable"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prettytable"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prettytable"
+}
